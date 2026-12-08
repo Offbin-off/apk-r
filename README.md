@@ -1,2 +1,0 @@
-# apk-r
-APK: R
